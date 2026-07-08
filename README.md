@@ -38,7 +38,7 @@ government-scheme-finder/
  
 ## Team
  
-**Team Star** 
+**Team** 
 - Dristi — ML / Scheme Matching Logic
 - Purnima — Backend (FastAPI)
 - Sweta — Frontend
