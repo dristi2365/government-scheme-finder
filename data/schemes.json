@@ -1,0 +1,140 @@
+[
+  {
+    "name": "Apanga Bhatta (Disability Allowance)",
+    "category": "Social Security",
+    "min_age": 16,
+    "max_age": 200,
+    "disability_required": true,
+    "benefit": "NPR 4,000/month, paid quarterly as NPR 12,000",
+    "documents_required": ["Disability ID card", "Citizenship certificate", "Ward recommendation"],
+    "verified": true
+  },
+  {
+    "name": "Jestha Nagarik Bhatta (Senior Citizen Allowance)",
+    "category": "Social Security",
+    "min_age": 70,
+    "max_age": 200,
+    "occupation": ["any"],
+    "benefit": "NPR 4,000/month (age 60+ for Dalits, single women, and Karnali residents)",
+    "documents_required": ["Citizenship certificate", "Age verification"],
+    "verified": true
+  },
+  {
+    "name": "Ekal Mahila Bhatta (Single Women Allowance)",
+    "category": "Social Security",
+    "min_age": 60,
+    "max_age": 200,
+    "gender": "female",
+    "marital_status_required": ["single", "widowed", "divorced"],
+    "benefit": "NPR 4,000/month allowance for helpless single women",
+    "documents_required": ["Citizenship certificate", "Marital status certificate from Ward Office"],
+    "verified": true
+  },
+  {
+    "name": "Dalit Bidhyarthi Chatrabritti (Dalit Student Scholarship)",
+    "category": "Education",
+    "min_age": 5,
+    "max_age": 25,
+    "occupation": ["student"],
+    "ethnicity_required": ["dalit"],
+    "benefit": "Tuition support + stationery allowance (amount varies by level)",
+    "documents_required": ["Caste certificate", "School enrollment certificate", "Citizenship of parent/guardian"],
+    "verified": false
+  },
+  {
+    "name": "Prabidhik Chatrabritti (Technical/Vocational Scholarship - CTEVT)",
+    "category": "Education",
+    "min_age": 15,
+    "max_age": 25,
+    "occupation": ["student"],
+    "max_income": 300000,
+    "benefit": "Partial to full tuition waiver for diploma/technical programs",
+    "documents_required": ["Income certificate", "Citizenship of parent/guardian", "Academic transcript"],
+    "verified": false
+  },
+  {
+    "name": "Krishi Anudan (Agriculture Subsidy)",
+    "category": "Agriculture",
+    "min_age": 18,
+    "max_age": 70,
+    "occupation": ["farmer"],
+    "benefit": "Subsidy on seeds, fertilizer, and farm equipment (rate varies by program)",
+    "documents_required": ["Citizenship certificate", "Land ownership/lease document", "Farmer registration"],
+    "verified": false
+  },
+  {
+    "name": "Yuwa Swarojgar Kosh (Youth Self-Employment Fund)",
+    "category": "Business/Employment",
+    "min_age": 18,
+    "max_age": 40,
+    "occupation": ["business_owner", "unemployed"],
+    "benefit": "Collateral-free loan (amount varies), subsidized interest",
+    "documents_required": ["Citizenship certificate", "Business plan", "Ward recommendation"],
+    "verified": false
+  },
+  {
+    "name": "Mahila Udyamsheelta Karja (Women Entrepreneurship Loan)",
+    "category": "Business/Employment",
+    "min_age": 18,
+    "max_age": 60,
+    "gender": "female",
+    "occupation": ["business_owner"],
+    "benefit": "Low-interest business loan through partner banks",
+    "documents_required": ["Citizenship certificate", "Business registration", "Business plan"],
+    "verified": false
+  },
+  {
+    "name": "Nagarik Arogya Bima (National Health Insurance Program)",
+    "category": "Health",
+    "min_age": 0,
+    "max_age": 200,
+    "occupation": ["any"],
+    "max_income": 500000,
+    "benefit": "Annual health coverage for a subsidized yearly premium (~NPR 3,500, waived for very low income)",
+    "documents_required": ["Citizenship certificate", "Family details"],
+    "verified": false
+  },
+  {
+    "name": "Bidesh Rojgar Kalyan Kosh (Foreign Employment Welfare Fund)",
+    "category": "Employment",
+    "min_age": 18,
+    "max_age": 60,
+    "occupation": ["any"],
+    "benefit": "Insurance/compensation for migrant workers and families, pre-departure training subsidy",
+    "documents_required": ["Labor permit", "Passport", "Citizenship certificate"],
+    "verified": false
+  },
+  {
+    "name": "Adibasi Janajati Chatrabritti (Indigenous Nationalities Scholarship)",
+    "category": "Education",
+    "min_age": 5,
+    "max_age": 25,
+    "occupation": ["student"],
+    "ethnicity_required": ["janajati"],
+    "benefit": "Tuition support + stationery allowance for indigenous/marginalized nationality students",
+    "documents_required": ["Ethnicity/caste certificate", "School enrollment certificate", "Citizenship of parent/guardian"],
+    "verified": false
+  },
+  {
+    "name": "Apanga Bidhyarthi Chatrabritti (Disabled Student Scholarship)",
+    "category": "Education",
+    "min_age": 5,
+    "max_age": 25,
+    "occupation": ["student"],
+    "disability_required": true,
+    "benefit": "Tuition waiver + additional support based on disability category (A/B/C severity grading)",
+    "documents_required": ["Disability ID card", "School enrollment certificate", "Citizenship of parent/guardian"],
+    "verified": false
+  },
+  {
+    "name": "Pro-Poor Targeted Scholarship (PPTS)",
+    "category": "Education",
+    "min_age": 5,
+    "max_age": 18,
+    "occupation": ["student"],
+    "max_income": 200000,
+    "benefit": "Cash allowance + stationery/materials support for economically disadvantaged school-level students (basic-level amounts are modest, historically NPR 450-600/year at lower tiers)",
+    "documents_required": ["Income certificate from Ward Office", "School enrollment certificate", "Citizenship of parent/guardian"],
+    "verified": true
+  }
+]
