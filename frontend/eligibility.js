@@ -1,88 +1,38 @@
-// =================================
-// Eligibility Form Logic
-// =================================
+const form = document.getElementById("eligibilityForm");
 
+if (form) {
+  form.addEventListener("submit", async function (event) {
+    event.preventDefault();
 
-const form = document.getElementById(
-    "eligibilityForm"
-);
+    const occupationMap = {
+      "Farmer": "farmer",
+      "Student": "student",
+      "Business Owner": "business_owner",
+      "Employee": "employee",
+      "Unemployed": "unemployed"
+    };
 
+    const userData = {
+      age: parseInt(document.getElementById("age").value),
+      income: parseInt(document.getElementById("income").value),
+      occupation: occupationMap[document.getElementById("occupation").value] || "any",
+      disability: document.getElementById("disability").value === "Yes"
+    };
 
+    try {
+      const response = await fetch("http://127.0.0.1:8000/match", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(userData)
+      });
 
-if(form){
+      const data = await response.json();
 
-
-form.addEventListener(
-"submit",
-function(event){
-
-
-event.preventDefault();
-
-
-
-const userData = {
-
-
-age:
-document.getElementById("age").value,
-
-
-income:
-document.getElementById("income").value,
-
-
-occupation:
-document.getElementById("occupation").value,
-
-
-location:
-document.getElementById("location").value,
-
-
-disability:
-document.getElementById("disability").value,
-
-
-category:
-document.getElementById("category").value,
-
-
-userType:
-document.getElementById("userType").value
-
-
-};
-
-
-
-
-// Save data temporarily
-
-localStorage.setItem(
-"userProfile",
-JSON.stringify(userData)
-);
-
-
-
-
-// Later replace with API call
-
-console.log(
-"User Profile:",
-userData
-);
-
-
-
-// Redirect to results page
-
-window.location.href="results.html";
-
-
-
-});
-
-
+      localStorage.setItem("matchedSchemes", JSON.stringify(data.matches));
+      window.location.href = "results.html";
+    } catch (error) {
+      console.error("Could not reach backend:", error);
+      alert("Couldn't connect to the server. Make sure the backend is running.");
+    }
+  });
 }
