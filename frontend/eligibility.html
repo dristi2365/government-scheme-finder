@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Eligibility Checker | GovScheme AI</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <script src="https://kit.fontawesome.com/7d2cb6954a.js"
+        crossorigin="anonymous"></script>
+
+</head>
+
+
+<body>
+
+
+<!-- ================= NAVBAR ================= -->
+
+<header>
+
+    <div class="container nav-container">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-landmark"></i>
+
+            <span>
+                GovScheme AI
+            </span>
+
+        </div>
+
+
+        <nav>
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a class="active" href="eligibility.html">
+                Eligibility
+            </a>
+
+            <a href="results.html">
+                Schemes
+            </a>
+
+            <a href="about.html">
+                About
+            </a>
+
+        </nav>
+
+
+    </div>
+
+</header>
+
+
+
+<!-- ================= PAGE HERO ================= -->
+
+
+<section class="scheme-banner">
+
+
+<div class="container">
+
+
+<h1>
+Check Your Eligibility
+</h1>
+
+
+<p>
+Answer a few questions and discover government schemes
+you qualify for.
+</p>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<!-- ================= FORM SECTION ================= -->
+
+
+<section>
+
+
+<div class="container">
+
+
+<div class="form-container">
+
+
+<div class="form-title">
+
+<h2>
+Tell Us About Yourself
+</h2>
+
+
+<p>
+Our AI will analyze your profile and find matching schemes.
+</p>
+
+
+</div>
+
+
+
+
+<!-- Progress -->
+
+<div class="progress-container">
+
+<div class="progress-bar"></div>
+
+</div>
+
+
+
+<form id="eligibilityForm">
+
+
+<div class="form-grid">
+
+
+
+<!-- Age -->
+
+<div class="form-group">
+
+<label>
+Age
+</label>
+
+
+<input 
+type="number"
+id="age"
+placeholder="Enter your age"
+required>
+
+
+</div>
+
+
+
+
+<!-- Income -->
+
+<div class="form-group">
+
+<label>
+Annual Income
+</label>
+
+
+<input
+type="number"
+id="income"
+placeholder="Enter annual income"
+required>
+
+
+</div>
+
+
+
+
+
+<!-- Occupation -->
+
+<div class="form-group">
+
+<label>
+Occupation
+</label>
+
+
+<select id="occupation">
+
+
+<option>
+Select occupation
+</option>
+
+
+<option>
+Farmer
+</option>
+
+
+<option>
+Student
+</option>
+
+
+<option>
+Business Owner
+</option>
+
+
+<option>
+Employee
+</option>
+
+
+<option>
+Unemployed
+</option>
+
+
+</select>
+
+
+</div>
+
+
+
+
+
+<!-- Location -->
+
+
+<div class="form-group">
+
+
+<label>
+Location
+</label>
+
+
+<input
+
+type="text"
+
+id="location"
+
+placeholder="District / Province"
+
+>
+
+
+</div>
+
+
+
+
+
+<!-- Disability -->
+
+
+<div class="form-group">
+
+
+<label>
+Disability Status
+</label>
+
+
+<select id="disability">
+
+
+<option>
+No
+</option>
+
+
+<option>
+Yes
+</option>
+
+
+</select>
+
+
+</div>
+
+
+
+
+
+
+<!-- Category -->
+
+<div class="form-group">
+
+
+<label>
+Social Category
+</label>
+
+
+<select id="category">
+
+
+<option>
+General
+</option>
+
+
+<option>
+SC/ST
+</option>
+
+
+<option>
+OBC
+</option>
+
+
+<option>
+Minority
+</option>
+
+
+</select>
+
+
+</div>
+
+
+
+
+
+<!-- User Type -->
+
+<div class="form-group full-width">
+
+
+<label>
+You are mainly a:
+</label>
+
+
+<select id="userType">
+
+
+<option>
+Select
+</option>
+
+
+<option>
+Farmer
+</option>
+
+
+<option>
+Student
+</option>
+
+
+<option>
+Entrepreneur
+</option>
+
+
+<option>
+Worker
+</option>
+
+
+</select>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+<button class="submit-btn"
+type="submit">
+
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+Find My Schemes
+
+
+</button>
+
+
+
+</form>
+
+
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<!-- ================= HOW IT WORKS ================= -->
+
+
+<section class="steps">
+
+
+<div class="container">
+
+
+<h2 class="section-title">
+
+How AI Finds Your Schemes
+
+</h2>
+
+
+
+<div class="step-grid">
+
+
+
+<div class="step">
+
+
+<div class="number">
+1
+</div>
+
+
+<h3>
+Profile Analysis
+</h3>
+
+
+<p>
+We analyze age, income, occupation and location.
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="step">
+
+
+<div class="number">
+2
+</div>
+
+
+<h3>
+Eligibility Matching
+</h3>
+
+
+<p>
+AI compares your details with available schemes.
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="step">
+
+
+<div class="number">
+3
+</div>
+
+
+<h3>
+Recommendations
+</h3>
+
+
+<p>
+You receive suitable schemes with documents.
+</p>
+
+
+</div>
+
+
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<!-- ================= FOOTER ================= -->
+
+
+<footer>
+
+
+<div class="container footer-grid">
+
+
+<div>
+
+
+<h3>
+GovScheme AI
+</h3>
+
+
+<p>
+Helping citizens access government benefits easily.
+</p>
+
+
+</div>
+
+
+
+
+<div>
+
+
+<h4>
+Quick Links
+</h4>
+
+
+<a href="index.html">
+Home
+</a>
+
+
+<a href="results.html">
+Schemes
+</a>
+
+
+<a href="about.html">
+About
+</a>
+
+
+</div>
+
+
+
+</div>
+
+
+
+<p class="copyright">
+
+© 2026 GovScheme AI
+
+</p>
+
+
+
+</footer>
+
+
+
+
+<script src="eligibility.js"></script>
+
+
+</body>
+
+</html>
