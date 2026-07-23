@@ -12,10 +12,17 @@ if (form) {
       "Unemployed": "unemployed"
     };
 
+    const genderMap = {
+      "Female": "female",
+      "Male": "male",
+      "Other": "other"
+    };
+
     const userData = {
       age: parseInt(document.getElementById("age").value),
       income: parseInt(document.getElementById("income").value),
       occupation: occupationMap[document.getElementById("occupation").value] || "any",
+      gender: genderMap[document.getElementById("gender").value] || null,
       disability: document.getElementById("disability").value === "Yes"
     };
 
