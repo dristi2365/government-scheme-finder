@@ -37,19 +37,3 @@ details at the official portal. Keep answers short, clear, and in plain language
     )
 
     return response.choices[0].message.content
-
-
-if __name__ == "__main__":
-    test_scheme = {
-        "name": "Dalit Bidhyarthi Chatrabritti (Dalit Student Scholarship)",
-        "category": "Education",
-        "min_age": 5,
-        "max_age": 25,
-        "occupation": ["student"],
-        "benefit": "Tuition support + stationery allowance (amount varies by level)",
-        "documents_required": ["Caste certificate", "School enrollment certificate", "Citizenship of parent/guardian"],
-        "verified": False
-    }
-
-    answer = explain_scheme(test_scheme, "What documents do I need for this?")
-    print(answer)
