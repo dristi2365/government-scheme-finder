@@ -23,7 +23,7 @@ Many people are unaware of government schemes they qualify for simply because in
  
 - **ML/Matching Logic**: Python
 - **Backend**: FastAPI
-- **Frontend**: Streamlit
+- **Frontend**: HTML, CSS and JavaScript
 - **AI Chatbot**: LLM API (OpenAI/Gemini) — stretch goal
 ## Project Structure
  
