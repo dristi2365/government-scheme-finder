@@ -1,5 +1,6 @@
 [
   {
+    "id": "apanga_bhatta",
     "name": "Apanga Bhatta (Disability Allowance)",
     "category": "Social Security",
     "min_age": 16,
@@ -10,6 +11,7 @@
     "verified": true
   },
   {
+    "id": "jestha_nagarik_bhatta",
     "name": "Jestha Nagarik Bhatta (Senior Citizen Allowance)",
     "category": "Social Security",
     "min_age": 70,
@@ -20,6 +22,7 @@
     "verified": true
   },
   {
+    "id": "ekal_mahila_bhatta",
     "name": "Ekal Mahila Bhatta (Single Women Allowance)",
     "category": "Social Security",
     "min_age": 60,
@@ -31,6 +34,7 @@
     "verified": true
   },
   {
+    "id": "dalit_bidhyarthi_chatrabritti",
     "name": "Dalit Bidhyarthi Chatrabritti (Dalit Student Scholarship)",
     "category": "Education",
     "min_age": 5,
@@ -42,6 +46,7 @@
     "verified": false
   },
   {
+    "id": "prabidhik_chatrabritti",
     "name": "Prabidhik Chatrabritti (Technical/Vocational Scholarship - CTEVT)",
     "category": "Education",
     "min_age": 15,
@@ -53,6 +58,7 @@
     "verified": false
   },
   {
+    "id": "krishi_anudan",
     "name": "Krishi Anudan (Agriculture Subsidy)",
     "category": "Agriculture",
     "min_age": 18,
@@ -63,6 +69,7 @@
     "verified": false
   },
   {
+    "id": "yuwa_swarojgar_kosh",
     "name": "Yuwa Swarojgar Kosh (Youth Self-Employment Fund)",
     "category": "Business/Employment",
     "min_age": 18,
@@ -73,6 +80,7 @@
     "verified": false
   },
   {
+    "id": "mahila_udyamsheelta_karja",
     "name": "Mahila Udyamsheelta Karja (Women Entrepreneurship Loan)",
     "category": "Business/Employment",
     "min_age": 18,
@@ -84,6 +92,7 @@
     "verified": false
   },
   {
+    "id": "nagarik_arogya_bima",
     "name": "Nagarik Arogya Bima (National Health Insurance Program)",
     "category": "Health",
     "min_age": 0,
@@ -95,6 +104,7 @@
     "verified": false
   },
   {
+    "id": "bidesh_rojgar_kalyan_kosh",
     "name": "Bidesh Rojgar Kalyan Kosh (Foreign Employment Welfare Fund)",
     "category": "Employment",
     "min_age": 18,
@@ -105,6 +115,7 @@
     "verified": false
   },
   {
+    "id": "adibasi_janajati_chatrabritti",
     "name": "Adibasi Janajati Chatrabritti (Indigenous Nationalities Scholarship)",
     "category": "Education",
     "min_age": 5,
@@ -116,6 +127,7 @@
     "verified": false
   },
   {
+    "id": "apanga_bidhyarthi_chatrabritti",
     "name": "Apanga Bidhyarthi Chatrabritti (Disabled Student Scholarship)",
     "category": "Education",
     "min_age": 5,
@@ -127,6 +139,7 @@
     "verified": false
   },
   {
+    "id": "pro_poor_targeted_scholarship",
     "name": "Pro-Poor Targeted Scholarship (PPTS)",
     "category": "Education",
     "min_age": 5,
