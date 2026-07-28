@@ -29,6 +29,7 @@ Many people are unaware of government schemes they qualify for simply because in
 
 ## Project Structure
 
+```
 sajilo-sewa/
 ├── .env              (GROQ_API_KEY, not committed)
 ├── ml/
@@ -52,6 +53,7 @@ sajilo-sewa/
 │   ├── schemes.json    (Scheme database)
 │   └── bookmarks.json  (Saved bookmarks, auto-generated)
 └── README.md
+```
 
 ## Team
 
