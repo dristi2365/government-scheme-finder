@@ -57,7 +57,6 @@ sajilo-sewa/
 
 ## Team
 
-Team Star — OrchidHackX 2026
 - Dristi — ML / Scheme Matching Logic
 - Purnima — Backend (FastAPI)
 - Sweta — Frontend
